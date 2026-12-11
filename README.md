@@ -39,4 +39,4 @@ Java e Spring pela Alura, com foco em API REST, banco de dados e testes. O objet
 ## Contato
 
 - E-mail: fabriciobuelta@gmail.com
-- LinkedIn: https://www.linkedin.com/in/fabr%C3%ADcio-buelta-386a86411/
+- LinkedIn: https://www.linkedin.com/in/fabriciobuelta/
