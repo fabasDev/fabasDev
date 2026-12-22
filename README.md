@@ -17,7 +17,7 @@ Também faço sites para pequenas empresas, então sei como é entregar um proje
 ## Outros projetos
 
 - [projeto-estoque-python](https://github.com/fabasDev/projeto-estoque-python): controle de estoque e registro de vendas pelo terminal, em Python
-- [Projeto-Linktree](https://github.com/fabasDev/Projeto-Linktree): página responsiva em HTML e CSS para reunir projetos e contatos, com layout feito no Figma
+- [contabancariaJava](https://github.com/fabasDev/contabancariaJava): Projeto de controle financeiro em java que roda no terminal
 
 ## Tecnologias
 
